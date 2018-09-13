@@ -7,4 +7,5 @@ Links to resources, and other useful stuff can be added here.
 ### Datasets
 
 - [**Pysäköintivirheet Helsingissä**](https://www.avoindata.fi/data/fi/dataset/pysakointivirheet-helsingissa)
+- [**Etelä-Helsingin liikennemerkit ja pysäköintipaikat**](https://www.avoindata.fi/data/fi/dataset/etela-helsingin-liikennemerkit-ja-pysakointipaikat)
 - [**Helsinki alueittain**](https://www.avoindata.fi/data/fi/dataset/helsinki-alueittain)
