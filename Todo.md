@@ -1,1 +1,4 @@
 - Clean data
+  - Parse XML
+  - Identify and remove useless data
+- Read about OpenStreetMap file
