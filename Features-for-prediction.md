@@ -3,4 +3,4 @@
 - Traffic signs
   - What laws apply to a given map point? Is there a pedestrian crossing/traffic light/etc near the spot? If so, give these spots a high risk.
 - Services nearby
-  - Maybe the spot is a busy place, and surveillance level is higher?
+  - Maybe the spot is a busy place, and surveillance level is higher? We might need several features for different types of services, and their distance from the spot. Maybe more?
