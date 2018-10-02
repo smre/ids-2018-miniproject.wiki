@@ -4,4 +4,8 @@
   - Throw the XML away, instead get the data from osmnx and save it to disk
 
 - Read about OpenStreetMap file format
-  - obsolete, instead study the osmnx-dataframes
+  - Obsolete, instead study the osmnx-dataframes
+
+- Traffic sign & parking spot data
+  - We need to know if a map point is near to a sign
+  - We also need to know, if a map point is in a free/paid parking zone
