@@ -7,5 +7,5 @@
   - Obsolete, instead study the osmnx-dataframes
 
 - Traffic sign & parking spot data
-  - We need to know if a map point is near to a sign
+  - We need to know if a map point is near a sign & which sign
   - We also need to know, if a map point is in a free/paid parking zone
