@@ -9,3 +9,6 @@
 - Traffic sign & parking spot data
   - We need to know if a map point is near a sign & which sign
   - We also need to know, if a map point is in a free/paid parking zone
+
+- Features for prediction
+  - Start adding feature candidates to the wiki page
