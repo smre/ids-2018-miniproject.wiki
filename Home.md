@@ -13,4 +13,4 @@ Links to resources, and other useful stuff can be added here.
 ### Webapp
 The best framework for the backend is probably Flask, as it is Python-based.
 
-- [**Flask tutorial](https://www.tutorialspoint.com/flask/)
+- [**Flask tutorial**](https://www.tutorialspoint.com/flask/)
