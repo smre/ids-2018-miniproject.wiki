@@ -6,3 +6,5 @@
   - Maybe the spot is a busy place, and surveillance level is higher? We might need several features for different types of services, and their distance from the spot. Maybe more?
 - Time of day
   - Many paid parking spots are free at night. Also the level of surveillance can vary at different times of day.
+- Duration of parking
+  - Many parking spots are free for a certain amount of time, after which it becomes illegal or paid
