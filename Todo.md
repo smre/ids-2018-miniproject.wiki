@@ -6,6 +6,7 @@
 - Read about OpenStreetMap file format
   - Obsolete, instead study the osmnx-dataframes
   - We need to know if a map point is on a street or in a building etc. Preferably get all the street points/polygons/whatever inside a bounding polygon
+  - Buildings are easier to get, there's a method for it in osmnx
 
 - Services in Helsinki
   - Find out how to get the data & download all of it
