@@ -1,1 +1,4 @@
 ### Let's list feature candidates here. Anything that comes to mind for now, later we can select the best ones.
+
+- Traffic signs
+  - What laws apply to a given map point? Is there a pedestrian crossing/traffic light/etc near the spot? If so, give these spots a high risk.
