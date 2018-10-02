@@ -7,6 +7,9 @@
   - Obsolete, instead study the osmnx-dataframes
   - We need to know if a map point is on a street or in a building etc. Preferably get all the street points/polygons/whatever inside a bounding polygon
 
+- Services in Helsinki
+  - Find out how to get the data & download all of it
+
 - Traffic sign & parking spot data
   - We need to know if a map point is near a sign & which sign
   - We also need to know, if a map point is in a free/paid parking zone
