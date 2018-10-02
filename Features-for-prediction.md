@@ -1,0 +1,1 @@
+### Let's list feature candidates here. Anything that comes to mind for now, later we can select the best ones.
