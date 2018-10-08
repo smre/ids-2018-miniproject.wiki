@@ -24,8 +24,8 @@
 
 - Fit model
 
-- Apply model for each point in street graph
+- Apply model for each node in street graph
 
-- Attach predicted risk into street graph points
+- Attach predicted risk into street graph nodes
 
 - Visualize results
