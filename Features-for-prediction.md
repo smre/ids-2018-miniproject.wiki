@@ -8,3 +8,5 @@
   - Many paid parking spots are free at night. Also the level of surveillance can vary at different times of day.
 - Duration of parking
   - Many parking spots are free for a certain amount of time, after which it becomes illegal or paid
+- Distance from service cluster centroid
+  - Obtain service data, cluster it, find "busy spots"
