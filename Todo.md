@@ -17,3 +17,13 @@
 
 - Features for prediction
   - Start adding feature candidates to the wiki page
+
+- Find out how to gather all feature information for each coordinate
+
+- Fit model
+
+- Apply model for each point in street graph
+
+- Attach predicted risk into street graph points
+
+- Visualize results
