@@ -18,7 +18,9 @@
 - Features for prediction
   - Start adding feature candidates to the wiki page
 
-- Find out how to gather all feature information for each coordinate
+- Find out how to gather all feature information for a single map point
+
+- Construct training data
 
 - Fit model
 
