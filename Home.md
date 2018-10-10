@@ -17,3 +17,6 @@ Links to resources, and other useful stuff can be added here.
 The best framework for the backend is probably Flask, as it is Python-based.
 
 - [**Flask tutorial**](https://www.tutorialspoint.com/flask/)
+
+### GIS tutorial
+- [**GIS tutorial**](https://automating-gis-processes.github.io/CSC18/index.html)
