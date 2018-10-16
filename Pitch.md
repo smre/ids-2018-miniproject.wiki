@@ -1,13 +1,28 @@
 # Script for the pitch
 
+** blank page on screen **
+
 * Lauri: Ok, how many of you have cars, hands up please.
 * Eino: Wow, less than we thought. Now, how many of you *love* parking tickets?
-...
 
-## Slide 1: Project title
+** cue first slide **
 
-## Slide 2: Analyze the risk of getting a parking ticket in central Helsinki
+* Maybe data can help you park safely.
+* We happened to find open data about parking violations around Helsinki
 
-## Slide 3: Find out if and how nearby services influence the risk
+** cue second slide **
 
-## Slide 4: Web application that will let the user enter an address, and see the predicted risks around that location
+* Parking tickets seem to happen everywhere
+* the distribution is however not uniform
+* There are clear hotspots for parking tickets
+* is there a pattern to this? is it possible to explain the hotspots by other factors than being in central helsinki?
+
+** cue second slide **
+
+* nearby services seem like a good indicator of how busy a place is
+* maybe the risk is higher near certain types of services in addition to the place being busy?
+
+** cue third slide
+
+* our app will estimate the risk based on nearby services
+
