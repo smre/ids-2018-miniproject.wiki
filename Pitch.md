@@ -35,4 +35,5 @@
 * User can enter an address, and see the risk of getting a parking ticket in that location.
 * This can be a valuable tool, especially for parking enforcement officials.
 	* With this tool, they can see what areas might need more surveillance.
+	* They can also see what streets have a high probability of having illegally parked cars there.
 
