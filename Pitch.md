@@ -31,5 +31,8 @@
 
 ## Slide 4: Web application that will let the user enter an address, and see the predicted risks around that location
 
-* our app will estimate the risk based on nearby services
+* Our web-application will estimate the risk based on nearby services
+* User can enter an address, and see the risk of getting a parking ticket in that location.
+* This can be a valuable tool, especially for parking enforcement officials.
+	* With this tool, they can see what areas might need more surveillance.
 
