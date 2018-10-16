@@ -36,4 +36,4 @@
 * This can be a valuable tool, especially for parking enforcement officials.
 	* With this tool, they can see what areas might need more surveillance.
 	* They can also see what streets have a high probability of having illegally parked cars there.
-
+* Or alternatively, wouldn't it be nice to be able to choose your parking spot in a way that minimizes your risk of getting a ticket? Accidents happen, you might forget to pay or you might be delayed and your parking payment might expire. Our application can help you with that.
