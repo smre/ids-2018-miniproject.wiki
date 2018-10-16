@@ -9,6 +9,12 @@
 
 * Maybe data can help you park safely.
 * We happened to find open data about parking violations around Helsinki
+* We want to use open data to analyze
+	* what kind of parking spots attract more fines
+	* what are low risk areas
+* Tell about the heatmap
+	* this is real parking fine data from 2014 to 2018
+	* as one can see, some places naturally attract more parking violations than others
 
 ** cue second slide **
 
