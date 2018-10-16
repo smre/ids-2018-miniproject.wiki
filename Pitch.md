@@ -15,12 +15,12 @@
 * We want to use open data to analyze
 	* what kind of parking spots attract more fines
 	* what are low risk areas
-        * Tell about the heatmap
-	    * this is real parking fine data from 2014 to 2018
-            * Parking tickets seem to happen everywhere
-            * the distribution is however not uniform
-            * There are clear hotspots for parking tickets
-            * is there a pattern to this? is it possible to explain the hotspots by other factors than being in central Helsinki?
+* Tell about the heatmap
+    * this is real parking fine data from 2014 to 2018
+    * Parking tickets seem to happen everywhere
+    * the distribution is however not uniform
+    * There are clear hotspots for parking tickets
+* Is there a pattern to this? is it possible to explain the hotspots by other factors than being in central Helsinki?
 
 ## Slide 3: Find out if and how nearby services influence the risk
 
