@@ -25,9 +25,9 @@
 ## Slide 3: Find out if and how nearby services influence the risk
 
 * Nearby services seem like a good indicator of how busy a place is.
+    * Tell about the image:
+        * The circles on the map are service clusters that represent the busiest spots in Helsinki.
 * Also, maybe the risk is higher near certain types of services, such as restaurants, movie theaters, hospitals, etc.
-* Tell about the image:
-    * The circles on the map are service clusters, generated from open service data in Helsinki
 
 ## Slide 4: Web application that will let the user enter an address, and see the predicted risks around that location
 
