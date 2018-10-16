@@ -12,8 +12,6 @@
 
 ## Slide 2: Analyze the risk of getting a parking ticket in central Helsinki
 
-* is there a pattern to this? is it possible to explain the hotspots by other factors than being in central Helsinki?
-
 * We want to use open data to analyze
 	* what kind of parking spots attract more fines
 	* what are low risk areas
@@ -22,6 +20,7 @@
             * Parking tickets seem to happen everywhere
             * the distribution is however not uniform
             * There are clear hotspots for parking tickets
+            * is there a pattern to this? is it possible to explain the hotspots by other factors than being in central Helsinki?
 
 ## Slide 3: Find out if and how nearby services influence the risk
 
